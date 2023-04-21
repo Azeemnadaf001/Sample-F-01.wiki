@@ -1,2 +1,2 @@
-|S No|Name|Mobile no|hobbies|
-|----|----|---------|-------|
+|S No|Name|Mobile no|hobbies|photos|
+|----|----|---------|-------|------|
